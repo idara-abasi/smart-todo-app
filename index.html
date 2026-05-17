@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart To-Do App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl p-6">
+
+```
+<!-- Header -->
+<h1 class="text-2xl font-bold text-gray-800 mb-4 text-center">
+  Smart To-Do List
+</h1>
+
+<!-- Input Section -->
+<div class="flex gap-2 mb-4">
+  <input 
+    id="taskInput"
+    type="text" 
+    placeholder="Enter a new task..."
+    class="flex-1 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400"
+  >
+  <button 
+    id="addBtn"
+    class="bg-indigo-500 text-white px-4 py-2 rounded-lg hover:bg-indigo-600 transition"
+  >
+    Add
+  </button>
+</div>
+
+<!-- Filter Buttons -->
+<div class="flex justify-between mb-4">
+  <button id="filterAll" class="filter-btn text-sm px-3 py-1 rounded bg-gray-200" data-filter="all">All</button>
+  <button id="filterCompleted" class="filter-btn text-sm px-3 py-1 rounded bg-gray-200" data-filter="completed">Completed</button>
+  <button id="filterPending" class="filter-btn text-sm px-3 py-1 rounded bg-gray-200" data-filter="pending">Pending</button>
+</div>
+
+<!-- Task List -->
+<ul id="taskList" class="space-y-2 max-h-64 overflow-y-auto">
+  <!-- Tasks will appear here -->
+</ul>
+
+<!-- Footer -->
+<div class="mt-4 flex justify-between items-center text-sm text-gray-600">
+  <span id="taskCount">0 tasks</span>
+  <button id="clearAll" class="text-red-500 hover:underline">
+    Clear All
+  </button>
+</div>
+```
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
